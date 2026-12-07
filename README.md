@@ -2,7 +2,7 @@
 
 Neurotype Reader is a bionic reading app that bolds the beginning of each word. Paste a passage or import an article, then adjust the emphasis while comparing both versions side by side. At 40% focus strength, “Reading rhythm” becomes **Rea**ding **rhy**thm.
 
-[Try the live app](https://neurotype-reader.urbansafariwear.chatgpt.site/) · [Built by Ayla Basha](https://www.linkedin.com/in/aylabasha/)
+[Try the live app](https://neurotypereader.com/) · [Built by Ayla Basha](https://www.linkedin.com/in/aylabasha/)
 
 ![The same passage in the original and focus views, with word emphasis set to 40%.](docs/mockups/reader-workspace.svg)
 
